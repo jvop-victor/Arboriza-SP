@@ -1,9 +1,5 @@
 -- =====================================================================
--- ARBORIZA SP — dados de exemplo (OPCIONAL)
--- =====================================================================
--- Rode depois do arborizacao_sp_completo.sql, só se quiser
--- ver o painel com movimento. Os CPFs abaixo são válidos (passam na
--- validação do site) e foram gerados só para teste.
+-- ARBORIZA SP — dados de exemplo
 -- =====================================================================
 
 USE arborizacao_sp;

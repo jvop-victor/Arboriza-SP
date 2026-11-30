@@ -38,7 +38,6 @@ CREATE TABLE regioes (
 );
 
 -- 2.2 Espécies de árvores adequadas para arborização urbana em SP
---     "imagem" guarda só o caminho da foto enviada pelo painel (ex.: img/ab12cd34.jpg)
 CREATE TABLE especies_arvores (
     id_especie      INT AUTO_INCREMENT PRIMARY KEY,
     nome_popular    VARCHAR(80)  NOT NULL UNIQUE,
@@ -75,8 +74,7 @@ CREATE TABLE pedidos (
     FOREIGN KEY (id_especie)  REFERENCES especies_arvores(id_especie)    ON DELETE RESTRICT
 );
 
--- 2.5 Usuários que podem entrar no painel administrativo (login do site)
---     perfil define o que a pessoa pode fazer no site:
+-- 2.5 Usuários que limita a capacidade de agir dentro do sistema
 --       admin     = tudo (cadastros, fluxo dos pedidos, exclusões e usuários)
 --       atendente = abre/edita pedidos e cadastra/edita clientes
 --       consulta  = somente leitura (início, pedidos e relatórios)
