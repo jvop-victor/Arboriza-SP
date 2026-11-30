@@ -49,4 +49,4 @@ Por utilizar **PHP** e **SQL**, é necessário um ambiente de servidor local (co
    - Acesse o gerenciador do banco (ex.: `http://localhost/phpmyadmin`), crie o banco de dados do projeto e importe o arquivo `.sql` disponível no repositório.
    - Verifique se as credenciais de conexão (host, usuário, senha e nome do banco) no arquivo de configuração PHP correspondem ao seu ambiente local.
 4. **Acesse o sistema no navegador:**
-   - Abra o navegador e acesse `http://localhost/arboriza_admin`.
+   - Abra o navegador e acesse `http://localhost/arboriza-sp`.
