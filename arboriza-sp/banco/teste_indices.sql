@@ -15,12 +15,6 @@
 --      estrangeira: o MySQL cria um índice automático para cada FOREIGN KEY.
 --      As tabelas de teste não têm FK, então a comparação é de verdade.
 --
--- Como rodar (XAMPP na porta 3307, sem senha). O -t deixa a saída em tabela:
---   C:\xampp\mysql\bin\mysql.exe -u root -h 127.0.0.1 -P 3307 --default-character-set=utf8mb4 -t < teste_indices.sql > resultado.txt
--- e abra o resultado.txt. Pode demorar de 10 a 60 segundos.
---
--- Requisitos: banco arborizacao_sp já criado (arborizacao_sp_completo.sql).
--- No fim há comandos para APAGAR as tabelas de teste.
 -- =====================================================================
 
 USE arborizacao_sp;
@@ -63,8 +57,6 @@ INSERT INTO seq_digitos (d) VALUES (0),(1),(2),(3),(4),(5),(6),(7),(8),(9);
 --   data: espalhada pelos últimos 2 anos (até 28/11/2026)
 --   cliente: 2.000 CPFs de teste (900.000.001-01 ...), ~50 pedidos cada
 --   cidade: ids 1 a 5 (as cidades do script do banco)
--- Para mudar o tamanho: tire ou acrescente um "CROSS JOIN seq_digitos x"
--- na parte (g) — cada junção multiplica por 10 (4 junções = 10.000 linhas).
 -- ---------------------------------------------------------------------
 SET @t0 = NOW(6);
 
@@ -222,8 +214,6 @@ EXPLAIN SELECT * FROM pedidos_com_idx WHERE YEAR(data_pedido) = 2026 AND MONTH(d
 -- =====================================================================
 -- Cada consulta é executada de verdade e cronometrada. O resultado vai
 -- para uma variável (INTO @x), então nada é impresso além do tempo.
--- DICA: rode o script DUAS vezes e use os números da segunda: na primeira
--- os dados ainda estão frios no disco e a comparação fica distorcida.
 -- =====================================================================
 
 -- Q1: Pedidos abertos (status = requisitado)
