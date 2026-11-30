@@ -41,7 +41,7 @@ Por utilizar **PHP** e **SQL**, é necessário um ambiente de servidor local (co
 
 1. **Clone este repositório dentro da pasta pública do seu servidor local** (ex.: `htdocs` no XAMPP):
    ```bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+   git clone [https://github.com/jvop-victor/Arboriza-SP](https://github.com/jvop-victor/Arboriza-SP)
    ```
 2. **Inicie os serviços:**
    - Abra o painel do seu servidor local e inicie o **Apache** e o **MySQL**.
@@ -49,4 +49,4 @@ Por utilizar **PHP** e **SQL**, é necessário um ambiente de servidor local (co
    - Acesse o gerenciador do banco (ex.: `http://localhost/phpmyadmin`), crie o banco de dados do projeto e importe o arquivo `.sql` disponível no repositório.
    - Verifique se as credenciais de conexão (host, usuário, senha e nome do banco) no arquivo de configuração PHP correspondem ao seu ambiente local.
 4. **Acesse o sistema no navegador:**
-   - Abra o navegador e acesse `http://localhost/seu-repositorio`.
+   - Abra o navegador e acesse `http://localhost/arboriza_admin`.
