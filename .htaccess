@@ -1,0 +1,6 @@
+# Bloqueia o download direto de scripts do banco e documentação pelo navegador
+<IfModule mod_authz_core.c>
+    <FilesMatch "\.(sql|md|txt)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
